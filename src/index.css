@@ -2429,9 +2429,9 @@ img {
 
   .hero-stage {
     width: 100vw;
-    height: 88svh;
+    height: 66svh;
     margin-top: 0;
-    bottom: 24px;
+    bottom: 110px;
   }
 
   .hero-bottom {
@@ -2444,7 +2444,7 @@ img {
 
   .hero-identity {
     position: absolute;
-    top: calc(50% - 5.8rem);
+    top: 32%;
     right: 0;
     left: 0;
     text-align: center;
@@ -2470,7 +2470,7 @@ img {
     gap: 10px 12px;
     position: absolute;
     right: 0;
-    bottom: 60px;
+    bottom: 24px;
     left: 0;
     width: 100%;
   }
