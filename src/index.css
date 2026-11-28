@@ -415,6 +415,7 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 9px;
   min-height: 48px;
   padding: 0 30px;
   border-radius: 9999px;
@@ -428,6 +429,14 @@ img {
   backdrop-filter: blur(10px);
   cursor: pointer;
   transition: all 0.3s ease;
+}
+
+.contact-icon-button {
+  width: 48px;
+  min-width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
 }
 
 .contact-button:hover {
@@ -2435,7 +2444,7 @@ img {
 
   .hero-identity {
     position: absolute;
-    top: calc(50% - 3.8rem);
+    top: calc(50% - 5.8rem);
     right: 0;
     left: 0;
     text-align: center;
@@ -2454,14 +2463,14 @@ img {
   .hero-actions {
     display: grid;
     grid-template-areas:
-      "scroll contact"
-      "resume resume";
-    grid-template-columns: 48px minmax(0, 1fr);
-    align-items: stretch;
+      "contact resume";
+    grid-template-columns: 48px 164px;
+    justify-content: center;
+    align-items: center;
     gap: 10px 12px;
     position: absolute;
     right: 0;
-    bottom: 24px;
+    bottom: 60px;
     left: 0;
     width: 100%;
   }
@@ -2479,7 +2488,7 @@ img {
 
   .resume-button {
     grid-area: resume;
-    width: 100%;
+    width: 164px;
   }
 
   .section {

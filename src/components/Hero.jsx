@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowDown, Download } from 'lucide-react';
+import { Download, Phone } from 'lucide-react';
 import portrait from '../assets/hero_assets/sudhakar-cutout.png';
 import resume from '../assets/hero_assets/resume.pdf';
 import { INTRO_STAGES } from '../introStages';
@@ -182,11 +182,12 @@ const Hero = ({
           </div>
 
           <div className="hero-actions">
-            <a href="#about" className="round-button" aria-label="Scroll to about section">
-              <ArrowDown size={19} strokeWidth={2} />
-            </a>
-            <a href="#contact" className="contact-button">
-              Contact
+            <a
+              href="#contact"
+              className="contact-button contact-icon-button"
+              aria-label="Contact"
+            >
+              <Phone size={21} strokeWidth={1.8} aria-hidden="true" />
             </a>
             <a
               href={resume}
@@ -194,8 +195,8 @@ const Hero = ({
               className="resume-button"
               aria-label="Download resume as PDF"
             >
-              <Download size={18} strokeWidth={1.8} aria-hidden="true" />
-              <span>Download Resume</span>
+              <Download size={21} strokeWidth={1.8} aria-hidden="true" />
+              <span>Resume</span>
             </a>
           </div>
         </motion.div>
