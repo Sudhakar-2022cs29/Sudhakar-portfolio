@@ -367,9 +367,9 @@ const Services = () => {
                 transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
               >
                 <div className="skill-core-pulse" />
-                <Braces size={46} strokeWidth={1.5} />
-                <strong>SUDHAKAR</strong>
-                <span>DEVELOPER</span>
+                <selected.icon size={42} strokeWidth={1.5} />
+                <strong>{selected.title}</strong>
+                <span>SKILL FOCUS</span>
               </motion.div>
 
               <svg className="skill-connection-lines" viewBox="0 0 650 520" aria-hidden="true">

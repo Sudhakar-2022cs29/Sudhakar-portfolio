@@ -2444,7 +2444,7 @@ img {
 
   .hero-identity {
     position: absolute;
-    top: 24%;
+    top: 20%;
     right: 0;
     left: 0;
     text-align: center;
@@ -2888,9 +2888,11 @@ img {
 .skill-core strong {
   position: absolute;
   bottom: 38px;
+  max-width: calc(100% - 20px);
   color: #fff;
-  font-size: 0.76rem;
+  font-size: clamp(0.52rem, 1vw, 0.76rem);
   letter-spacing: 0.03em;
+  white-space: nowrap;
 }
 
 .skill-core span {
