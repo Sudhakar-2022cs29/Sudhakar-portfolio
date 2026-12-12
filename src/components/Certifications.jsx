@@ -4,6 +4,10 @@ import { ArrowUpRight, Award, BadgeCheck, CalendarDays, Clock3, X } from 'lucide
 import Reveal from './Reveal';
 
 import aiTypesImage from '../assets/certifications/artificial-intelligence-types.png';
+import agileScrumImage from '../assets/certifications/agile-scrum-in-practice.png';
+import awsServerlessImage from '../assets/certifications/aws-serverless-containers-net.png';
+import computerVisionImage from '../assets/certifications/computer-vision-101.png';
+import deepLearningImage from '../assets/certifications/introduction-to-deep-learning.png';
 import deloitteImage from '../assets/certifications/deloitte-cyber-simulation.png';
 import generativeAiImage from '../assets/certifications/generative-ai-unleashing.png';
 import nptelImage from '../assets/certifications/nptel-internet-of-things.png';
@@ -12,15 +16,20 @@ import promptEngineeringImage from '../assets/certifications/prompt-engineering.
 
 const certifications = [
   {
-    id: 'oracle-oci-foundations',
-    title: 'Oracle Cloud Infrastructure 2025 Certified Foundations Associate',
-    issuer: 'Oracle University',
-    category: 'Cloud',
-    image: oracleImage,
-    completionDate: 'March 21, 2025',
-    validUntil: 'March 21, 2027',
-    featured: true,
-    verificationUrl: '',
+    id: 'introduction-to-deep-learning',
+    title: 'Introduction to Deep Learning',
+    issuer: 'Infosys Springboard',
+    category: 'AI & Deep Learning',
+    image: deepLearningImage,
+    completionDate: 'May 2, 2026',
+  },
+  {
+    id: 'computer-vision-101',
+    title: 'Computer Vision 101',
+    issuer: 'Infosys Springboard',
+    category: 'AI & Computer Vision',
+    image: computerVisionImage,
+    completionDate: 'May 2, 2026',
   },
   {
     id: 'generative-ai-unleashing',
@@ -48,6 +57,33 @@ const certifications = [
     image: aiTypesImage,
     completionDate: 'April 8, 2026',
     verificationUrl: '',
+  },
+  {
+    id: 'aws-serverless-containers-net',
+    title: 'AWS-DGL-SS-Choosing Serverless Containers for .NET',
+    issuer: 'Infosys Springboard',
+    category: 'Cloud & Development',
+    image: awsServerlessImage,
+    completionDate: 'June 17, 2026',
+  },
+  {
+    id: 'oracle-oci-foundations',
+    title: 'Oracle Cloud Infrastructure 2025 Certified Foundations Associate',
+    issuer: 'Oracle University',
+    category: 'Cloud',
+    image: oracleImage,
+    completionDate: 'March 21, 2025',
+    validUntil: 'March 21, 2027',
+    featured: true,
+    verificationUrl: '',
+  },
+  {
+    id: 'agile-scrum-in-practice',
+    title: 'Agile Scrum in Practice',
+    issuer: 'Infosys Springboard',
+    category: 'Agile',
+    image: agileScrumImage,
+    completionDate: 'May 3, 2026',
   },
   {
     id: 'deloitte-cyber-simulation',
